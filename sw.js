@@ -1,5 +1,5 @@
 const prefix='garden:'+self.registration.scope+':'
-const version=prefix+'5617079147ae1d'
+const version=prefix+'dd675fd44c116a'
 const paths=["index.html","game.js","style.css","install.js","app.webmanifest","assets/1.jpg","assets/10.jpg","assets/11.jpg","assets/12.jpg","assets/2.jpg","assets/3.jpg","assets/4.jpg","assets/5.jpg","assets/6.jpg","assets/7.jpg","assets/8.jpg","assets/9.jpg","assets/icon.png","assets/launch.jpg","assets/menu.jpg","assets/pieces.jpg","assets/small.png"]
 const home=new URL('index.html',self.registration.scope).href
 const urls=new Set(paths.map(f=>new URL(f,self.registration.scope).href))
