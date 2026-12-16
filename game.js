@@ -162,7 +162,7 @@ function solitaire(){
   if(!col.length)html+=blank(f,'column')
   col.forEach((c,j)=>{
    const down=j<s.down[f]
-   html+=down?'<div class="pattern faceDown" style="top:'+top+'cqw"></div>':btn(f,j,c,'top:'+top+'cqw',j<col.length-1)
+   html+=down?'<div class="pattern faceDown" style="top:'+top+'cqw"></div>':btn(f,j,c,'top:'+top+'cqw'+(j<col.length-1?';height:'+(gap+.25)+'cqw;--pip:'+Math.min(4.4,gap-.55)+'cqw':''),j<col.length-1)
    top+=down?2.65:gap
   })
   html+='</div>'

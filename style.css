@@ -167,3 +167,5 @@ header .control svg{flex:none;width:3.55cqw;height:3.55cqw}
 header .control{padding:0 .65cqw}
 .large header .control{font-size:3.26cqw}
 
+
+.column .playcard.partial{border-radius:1cqw 1cqw 0 0;font-size:var(--pip);padding-top:.16cqw;gap:.45cqw}.column .partial span{font-size:var(--pip)}
