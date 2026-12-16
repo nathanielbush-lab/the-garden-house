@@ -1,0 +1,21 @@
+{
+  "name": "The Garden House",
+  "short_name": "Games",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d382f",
+  "theme_color": "#0d382f",
+  "icons": [
+    {
+      "src": "assets/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/small.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
